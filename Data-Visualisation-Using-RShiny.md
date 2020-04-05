@@ -2,7 +2,7 @@
 
 The **Data Visualisation Using RShiny Course** grew from two 3-day training courses given in Bagamoyo and Arusha, Tanzania in August 2019 to students and researchers from the University of Dar es Salaam, Ifakara Health Institute, and the Nelson Mandela African Institute of Science and Technology (NM-AIST).
 
-The original version of this course can be found in the following repository: https://github.com/eaferguson/ShinyCourse
+The original version of this course can be found in the following [repository:](https://github.com/eaferguson/ShinyCourse)
 
 [[images/nmaist.jpg]]
 [[images/bagamoyo.jpg]]
@@ -10,14 +10,24 @@ The original version of this course can be found in the following repository: ht
 
 # Course Overview
 
+The course takes users with a knowledge of the basics of R and the `tidyverse` to building their own interactive shiny apps. 
+
+Participants are provided with a sample data set from a novel mystery disease which is affecting animals and humans across Tanzania. Over the next few days participants are taught to explore the data, plotting the time series of the cases and to mapping the data. 
+
 [[images/headline.png]]
 
-The course takes users with a knowledge of the basics of R and the `tidyverse` to building their own interactive shiny apps. Participants are provided with a sample data set from a novel mystery disease which is affecting animals and humans across Tanzania. Over the next few days participants are taught to explore the data, plotting the time series of the cases and to mapping the data. 
+After learning the basics of how to make a Shiny app on Day 1, students are given a working app showing the time series of cases over time. In the exercises that follow they build on this app to add great complexity and discover new features of a Shiny app. 
+
+[[images/day1_timeseries_3.png]]
+
+On Day 2, students are introduced to building a map in leaflet and then creating a leaflet map app in RShiny.
+
+[[images/Day2_map_2.png]]
+
 
 ## Course contents
 
-The contents of this course include a slide decks for each day, html worksheets with guides to the exercises and an overview of the subject material and apps for each day. 
-
+The contents of this course include a slide decks for each day, exercises and corresponding apps, and an overview of the subject material. 
 Answers to the exercises are covered in the slides and provided in the folder Master Apps, which will be provided to attendees at the end of the workshop. 
 
 # Course Overview
