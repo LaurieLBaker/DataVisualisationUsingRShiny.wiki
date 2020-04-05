@@ -5,31 +5,32 @@ The **Data Visualisation Using RShiny Course** grew from two 3-day training cour
 The original version of this course can be found in the following [repository:](https://github.com/eaferguson/ShinyCourse)
 
 [[images/nmaist.jpg]]
-[[images/bagamoyo.jpg]]
+Group photo with students from the University of Glasgow and Nelson Mandela African Institute of Science and Technology.
 
+[[images/bagamoyo.jpg]]
+Group photo with students from the University of Dar es Salaam and Ifakara Health Institute. 
 
 # Course Overview
 
 The course takes users with a knowledge of the basics of R and the `tidyverse` to building their own interactive shiny apps. 
 
-Participants are provided with a sample data set from a novel mystery disease which is affecting animals and humans across Tanzania. Over the next few days participants are taught to explore the data, plotting the time series of the cases and to mapping the data. 
+Participants are provided with a sample data set from a novel mystery disease which is affecting animals and humans across Tanzania. Over the next few days participants learn to explore the data and make interactive Shiny apps to visualise the temporal and spatial spread of the disease.
 
 [[images/headline.png]]
 
-After learning the basics of how to make a Shiny app on Day 1, students are given a working app showing the time series of cases over time. In the exercises that follow they build on this app to add great complexity and discover new features of a Shiny app. 
+After learning the basics of how to make a Shiny app on Day 1, students are given a working app showing the time series of cases over time. In the exercises that follow, students build on the base app, adding additional features that showcase different options in Shiny and add greater detail to the app. 
 
-[[images/day1_timeseries_3.png]]
+[[images/day1_timeseries_3.PNG]]
 
-On Day 2, students are introduced to building maps using leaflet and then creating a leaflet app in RShiny. In the exercises, students learn to add additional features and add greater complexity to the app.
+On Day 2, students are introduced to creating leaflet maps in R and then introduced to making a leaflet map app in RShiny. Similar to Day 3. 
 
 [[images/Day2_map_2.png]]
 
 
 ## Course contents
 
-The contents of this course include slide decks for each day, exercises and the corresponding apps, and an overview of the subject material. 
-
-Answers to the exercises are covered in the slides and answers to the apps are provided in the folder Master Apps which is provided to attendees at the end of the workshop. 
+The contents of this course include a slide decks for each day, exercises and corresponding apps, and an overview of the subject material. 
+Answers to the exercises are covered in the slides and provided in the folder Master Apps, which will be provided to attendees at the end of the workshop. 
 
 # Course Overview
 
@@ -48,47 +49,44 @@ Answers to the exercises are covered in the slides and answers to the apps are p
 * Review
 * Build your own app
 
-# Learning Outcomes
+## File guide
 
-## Day 1:
-
-## Day 2:
-
-## Day 3:
-
-# File guide
-
-## **Apps:** The starting app templates for each exercise.
-
-### Day 1
+### **Apps:** The starting app templates for each exercise.
  * Day 1 - barplot_1
  * Day 1 - barplot_2
  * Day 1 - timeseries_1
  * Day 1 - timeseries_2
  * Day 1 - timeseries_3
  * Day 1 - timeseries_4
-
-### Day 2
-
  * Day 2 - map_1
  * Day 2 - map_2
  * Day 2 - map_3
  * Day 2 - map_4
+### **Day 1:** Slides and worksheets for Day 1 of the workshop.
+ * data
+ * scripts: starting script for "getting to know data" exercise.
+ * slides: 
+    * d1_intro
+    * d1_shiny_slides
+ * worksheets
+    * 1.0 worksheet : exercises for day 1.
+### **Day 2:** Slides and worksheets for Day 2 of the workshop.
+### **Day 3:** Slides and worksheets for Day 3 of the workshop.
 
-## Resources for lecturers:
+Resources for lecturers:
 ### **Master Apps:** End goal templates for each practice session - these will be provided to attendees at the end of the workshop.
 ### **printing:** Worksheets for participants and worksheets with answers (highlighted code-changes) for lecturers. 
 ### **Templates:** Simple app templates (basic, top-tab, side-tab, dashboard).
 
 
 ## Additional resources:
-
-* Also included are templates for more advance dashboard layouts.
+* Also included are templates for making more advance dashboards.
 
 # Prerequisites
 
-This course assumes a basic familiarity and understanding of R and familiarity with the `tidyverse` set of packages. In the first part of the course we review the dplyr single verbs (filter, select, mutate, group_by). 
+This course assumes a basic familiarity and understanding of R and familiarity with the `tidyverse` set of packages. 
 
+# Learning Outcomes
 
 # About the authors
 
