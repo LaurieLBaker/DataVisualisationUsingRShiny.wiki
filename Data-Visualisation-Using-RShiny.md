@@ -4,8 +4,9 @@ The **Data Visualisation Using RShiny Course** grew from two 3-day training cour
 
 The original version of this course can be found in the following repository: https://github.com/eaferguson/ShinyCourse
 
-[[../images/nmaist.jpg]]
-[[../images/bagamoyo.jpg]]
+[["./images/nmaist.jpg"]]
+[["../images/bagamoyo.jpg"]]
+
 
 # Course Overview
 
