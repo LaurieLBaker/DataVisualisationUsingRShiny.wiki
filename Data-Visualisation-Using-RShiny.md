@@ -18,40 +18,41 @@ Participants are provided with a sample data set from a novel mystery disease wh
 
 [[images/headline.png]]
 
-After learning the basics of how to make a Shiny app on Day 1, students are given a working app showing the time series of cases over time. In the exercises that follow, students build on the base app, adding additional features that showcase different options in Shiny and add greater detail to the app. 
-
-[[images/day1_timeseries_3.PNG]]
-
-On Day 2, students are introduced to creating leaflet maps in R and then introduced to making a leaflet map app in RShiny. Similar to Day 3. 
-
-[[images/Day2_map_2.png]]
-
-
-## Course contents
-
-The contents of this course include a slide decks for each day, exercises and corresponding apps, and an overview of the subject material. 
-Answers to the exercises are covered in the slides and provided in the folder Master Apps, which will be provided to attendees at the end of the workshop. 
-
-# Course Overview
-
 ## Day 1: 
 * Getting to know your data
 * Data subsetting and summarising
 * Building exploratory plots
 * Building an interactive plot in RShiny
 
+After learning the basics of how to make a Shiny app on Day 1, students are given a working app showing the time series of cases over time. In the exercises that follow, students build on the base app, adding additional features that showcase different options in Shiny and add greater detail to the app. 
+
+[[images/day1_timeseries_3.PNG]]
+
 ## Day 2:
 * Introduction to leaflet
 * Building a leaflet map in R
 * Building an interactive leaflet map using RShiny
 
+On Day 2, students are introduced to creating leaflet maps in R and then introduced to making a leaflet map app in RShiny. Similar to Day 3. 
+
+[[images/Day2_map_2.png]]
+
+
+
 ## Day 3:
 * Review
 * Build your own app
 
-## File guide
+Students plan their own app, first by drawing an outline of their app, considering what plots to make, what parts of the app to make interactive, and what types of widgets they will include. Then students start by building the static version of these plots, adding in the interactivity once they have the plots looking the way they want. 
 
-### **Apps:** The starting app templates for each exercise.
+## Course contents
+
+The contents of this course include a slide decks for each day, exercises and corresponding apps, and an overview of the subject material. 
+Answers to the exercises are covered in the slides and provided in the folder Master Apps, which will be provided to attendees at the end of the workshop. 
+
+# File guide
+
+## **Apps:** The starting app templates for each exercise.
  * Day 1 - barplot_1
  * Day 1 - barplot_2
  * Day 1 - timeseries_1
@@ -62,7 +63,8 @@ Answers to the exercises are covered in the slides and provided in the folder Ma
  * Day 2 - map_2
  * Day 2 - map_3
  * Day 2 - map_4
-### **Day 1:** Slides and worksheets for Day 1 of the workshop.
+
+## **Day 1:** Slides and worksheets for Day 1 of the workshop.
  * data
  * scripts: starting script for "getting to know data" exercise.
  * slides: 
@@ -70,10 +72,10 @@ Answers to the exercises are covered in the slides and provided in the folder Ma
     * d1_shiny_slides
  * worksheets
     * 1.0 worksheet : exercises for day 1.
-### **Day 2:** Slides and worksheets for Day 2 of the workshop.
-### **Day 3:** Slides and worksheets for Day 3 of the workshop.
+## **Day 2:** Slides and worksheets for Day 2 of the workshop.
+## **Day 3:** Slides and worksheets for Day 3 of the workshop.
 
-Resources for lecturers:
+## Resources for lecturers:
 ### **Master Apps:** End goal templates for each practice session - these will be provided to attendees at the end of the workshop.
 ### **printing:** Worksheets for participants and worksheets with answers (highlighted code-changes) for lecturers. 
 ### **Templates:** Simple app templates (basic, top-tab, side-tab, dashboard).
