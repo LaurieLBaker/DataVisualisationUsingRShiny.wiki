@@ -43,7 +43,7 @@ On Day 2, students are introduced to creating leaflet maps in R and then introdu
 * Review
 * Build your own app
 
-[[images/bagamoyo_working.png]]
+[[images/bagamoyo_working.PNG]]
 
 Students plan their own app, first by drawing an outline of their app, considering what plots to make, what parts of the app to make interactive, and what types of widgets they will include. Then students start by building the static version of these plots, adding in the interactivity once they have the plots looking the way they want. 
 
