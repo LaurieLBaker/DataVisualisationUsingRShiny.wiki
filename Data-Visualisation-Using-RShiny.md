@@ -22,7 +22,7 @@ After learning the basics of how to make a Shiny app on Day 1, students are give
 
 On Day 2, students are introduced to building a map in leaflet and then creating a leaflet map app in RShiny.
 
-[[images/Day2_map_2.png]]
+[[images/Day2_map_2.PNG]]
 
 
 ## Course contents
