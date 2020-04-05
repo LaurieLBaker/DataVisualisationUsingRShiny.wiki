@@ -20,15 +20,16 @@ After learning the basics of how to make a Shiny app on Day 1, students are give
 
 [[images/day1_timeseries_3.png]]
 
-On Day 2, students are introduced to building a map in leaflet and then creating a leaflet map app in RShiny.
+On Day 2, students are introduced to building maps using leaflet and then creating a leaflet app in RShiny. In the exercises, students learn to add additional features and add greater complexity to the app.
 
 [[images/Day2_map_2.png]]
 
 
 ## Course contents
 
-The contents of this course include a slide decks for each day, exercises and corresponding apps, and an overview of the subject material. 
-Answers to the exercises are covered in the slides and provided in the folder Master Apps, which will be provided to attendees at the end of the workshop. 
+The contents of this course include slide decks for each day, exercises and the corresponding apps, and an overview of the subject material. 
+
+Answers to the exercises are covered in the slides and answers to the apps are provided in the folder Master Apps which is provided to attendees at the end of the workshop. 
 
 # Course Overview
 
@@ -47,44 +48,47 @@ Answers to the exercises are covered in the slides and provided in the folder Ma
 * Review
 * Build your own app
 
-## File guide
+# Learning Outcomes
 
-### **Apps:** The starting app templates for each exercise.
+## Day 1:
+
+## Day 2:
+
+## Day 3:
+
+# File guide
+
+## **Apps:** The starting app templates for each exercise.
+
+### Day 1
  * Day 1 - barplot_1
  * Day 1 - barplot_2
  * Day 1 - timeseries_1
  * Day 1 - timeseries_2
  * Day 1 - timeseries_3
  * Day 1 - timeseries_4
+
+### Day 2
+
  * Day 2 - map_1
  * Day 2 - map_2
  * Day 2 - map_3
  * Day 2 - map_4
-### **Day 1:** Slides and worksheets for Day 1 of the workshop.
- * data
- * scripts: starting script for "getting to know data" exercise.
- * slides: 
-    * d1_intro
-    * d1_shiny_slides
- * worksheets
-    * 1.0 worksheet : exercises for day 1.
-### **Day 2:** Slides and worksheets for Day 2 of the workshop.
-### **Day 3:** Slides and worksheets for Day 3 of the workshop.
 
-Resources for lecturers:
+## Resources for lecturers:
 ### **Master Apps:** End goal templates for each practice session - these will be provided to attendees at the end of the workshop.
 ### **printing:** Worksheets for participants and worksheets with answers (highlighted code-changes) for lecturers. 
 ### **Templates:** Simple app templates (basic, top-tab, side-tab, dashboard).
 
 
 ## Additional resources:
-* Also included are templates for making more advance dashboards.
+
+* Also included are templates for more advance dashboard layouts.
 
 # Prerequisites
 
-This course assumes a basic familiarity and understanding of R and familiarity with the `tidyverse` set of packages. 
+This course assumes a basic familiarity and understanding of R and familiarity with the `tidyverse` set of packages. In the first part of the course we review the dplyr single verbs (filter, select, mutate, group_by). 
 
-# Learning Outcomes
 
 # About the authors
 
