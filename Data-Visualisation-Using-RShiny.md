@@ -9,7 +9,7 @@ The original version of this course can be found in the following repository: ht
 
 # Course Overview
 
-[[images/headline.jpg]]
+[[images/headline.png]]
 
 The course takes users with a knowledge of the basics of R and the `tidyverse` to building their own interactive shiny apps. Participants are provided with a sample data set from a novel mystery disease which is affecting animals and humans across Tanzania. Over the next few days participants are taught to explore the data, plotting the time series of the cases and to mapping the data. 
 
