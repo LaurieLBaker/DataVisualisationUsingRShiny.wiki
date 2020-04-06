@@ -2,7 +2,7 @@
 
 The **Data Visualisation Using RShiny Course** grew from two 3-day training courses given in Bagamoyo and Arusha, Tanzania in August 2019 to students and researchers from the University of Dar es Salaam, Ifakara Health Institute, and the Nelson Mandela African Institute of Science and Technology (NM-AIST).
 
-The original version of this course can be found in the following [repository:](https://github.com/eaferguson/ShinyCourse)
+The original version of this course can be found in the following [repository](https://github.com/eaferguson/ShinyCourse)
 
 [[images/nmaist.jpg]]
 Group photo with students from the University of Glasgow and Nelson Mandela African Institute of Science and Technology.
@@ -33,7 +33,7 @@ After learning the basics of how to make a Shiny app on Day 1, students are give
 * Building a leaflet map in R
 * Building an interactive leaflet map using RShiny
 
-On Day 2, students are introduced to creating leaflet maps in R and then introduced to making a leaflet map app in RShiny. Similar to Day 3. 
+On Day 2, students are introduced to creating leaflet maps in R and then introduced to making a leaflet map app in RShiny. Similar to Day 2 students are provided with a base leaflet map to which they add greater complexity. 
 
 [[images/Day2_map_2.png]]
 
